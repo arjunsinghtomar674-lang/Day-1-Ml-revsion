@@ -270,7 +270,7 @@ Deployment
 * ROC Curve
 * ROC-AUC
 
----
+* **Status:** ✅ Completed
 
 # 🔟 Model Improvement
 
@@ -302,7 +302,7 @@ I will practice building proper production-style ML pipelines using:
 * Preventing Data Leakage
 * Saving Trained Models
 
----
+* **Status:** ✅ Completed
 
 # 1️⃣2️⃣ End-to-End ML Projects
 
@@ -363,10 +363,10 @@ Deployment
 | Regression            | ✅      |
 | Classification        | ✅      |
 | Unsupervised Learning | ⏳      |
-| Model Evaluation      | ⏳      |
-| Cross Validation      | ⏳      |
+| Model Evaluation      | ✅      |
+| Cross Validation      | ✅      |
 | Hyperparameter Tuning | ⏳      |
-| ML Pipelines          | ⏳      |
+| ML Pipelines          | ✅      |
 | End-to-End Projects   | ⏳      |
 | Deployment            | ⏳      |
 
@@ -487,10 +487,10 @@ Visualization   ✅
 EDA             ✅
 Feature Eng.    ✅
 Preprocessing   ✅
-ML Algorithms   ⏳
-Evaluation      ⏳
+ML Algorithms   ✅
+Evaluation      ✅
 Tuning          ⏳
-Pipelines       ⏳
+Pipelines       ✅
 Projects        ⏳
 Deployment      ⏳
 ```
